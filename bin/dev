@@ -1,0 +1,108 @@
+#!/usr/bin/env bash
+# Local live-preview server for the site (native Ruby, no Docker).
+#
+# Usage: bin/dev [options] [-- extra jekyll serve args]
+#   --drafts        also render posts in _drafts/
+#   --port N        HTTP port (default: 4000)
+#   --host H        bind address (default: 127.0.0.1; use 0.0.0.0 to test from other devices)
+#   --fresh         run `jekyll clean` first (clears _site and .jekyll-cache)
+#   --production    build with JEKYLL_ENV=production (enables minification, analytics, etc.)
+#   --no-watch-config  don't restart Jekyll when _config.yml changes
+#
+# The server live-reloads the browser on content changes. Jekyll never re-reads
+# _config.yml on its own, so this script restarts it whenever that file changes.
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+port=4000
+host=127.0.0.1
+drafts=()
+fresh=false
+watch_config=true
+jekyll_env=development
+extra=()
+
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        --drafts) drafts=(--drafts) ;;
+        --port) port="$2"; shift ;;
+        --host) host="$2"; shift ;;
+        --fresh) fresh=true ;;
+        --production) jekyll_env=production ;;
+        --no-watch-config) watch_config=false ;;
+        --) shift; extra=("$@"); break ;;
+        -h|--help) sed -n '2,14p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        *) echo "Unknown option: $1 (see bin/dev --help)" >&2; exit 1 ;;
+    esac
+    shift
+done
+
+# --- Toolchain checks --------------------------------------------------------
+want_ruby="$(cat .ruby-version 2>/dev/null || true)"
+have_ruby="$(ruby -e 'print RUBY_VERSION')"
+if [[ -n "$want_ruby" && "$have_ruby" != "$want_ruby" ]]; then
+    echo "warning: Ruby $have_ruby is active but .ruby-version asks for $want_ruby." >&2
+    echo "         With rbenv: rbenv install $want_ruby (then re-run bin/dev)." >&2
+fi
+if ! command -v magick >/dev/null && ! command -v convert >/dev/null; then
+    echo "warning: ImageMagick not found; responsive image variants won't be generated (brew install imagemagick)." >&2
+fi
+
+# Install gems into vendor/bundle (see .bundle/config) when Gemfile.lock changes.
+bundle config set --local path vendor/bundle >/dev/null
+bundle check >/dev/null 2>&1 || bundle install
+
+if $fresh; then
+    bundle exec jekyll clean
+fi
+
+# --- Serve -------------------------------------------------------------------
+export JEKYLL_ENV="$jekyll_env"
+jekyll_pid=""
+
+start_jekyll() {
+    bundle exec jekyll serve --livereload --host "$host" --port "$port" --trace \
+        ${drafts[@]+"${drafts[@]}"} ${extra[@]+"${extra[@]}"} &
+    jekyll_pid=$!
+}
+
+stop_jekyll() {
+    if [[ -n "$jekyll_pid" ]] && kill -0 "$jekyll_pid" 2>/dev/null; then
+        kill "$jekyll_pid" 2>/dev/null || true
+        wait "$jekyll_pid" 2>/dev/null || true
+    fi
+    jekyll_pid=""
+}
+
+trap 'stop_jekyll; exit 0' INT TERM
+trap 'stop_jekyll' EXIT
+
+config_mtime() { stat -f %m _config.yml 2>/dev/null || stat -c %Y _config.yml; }
+
+echo "Serving JEKYLL_ENV=$jekyll_env at http://$host:$port/ (Ctrl-C to stop)"
+start_jekyll
+
+if ! $watch_config; then
+    wait "$jekyll_pid"
+    exit $?
+fi
+
+last="$(config_mtime)"
+while true; do
+    sleep 1
+    if ! kill -0 "$jekyll_pid" 2>/dev/null; then
+        wait "$jekyll_pid" 2>/dev/null && status=0 || status=$?
+        echo "Jekyll exited (status $status). Fix the error, then save _config.yml to retry or Ctrl-C to quit." >&2
+        jekyll_pid=""
+        # Wait for a config change before restarting, so a broken build doesn't spin.
+        while [[ "$(config_mtime)" == "$last" ]]; do sleep 1; done
+    fi
+    now="$(config_mtime)"
+    if [[ "$now" != "$last" ]]; then
+        last="$now"
+        echo ">>> _config.yml changed; restarting Jekyll"
+        stop_jekyll
+        start_jekyll
+    fi
+done

@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Serve site (live reload)",
+      "type": "shell",
+      "command": "bin/dev",
+      "isBackground": true,
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": {
+        "owner": "jekyll",
+        "pattern": { "regexp": "^\\s*(Liquid Exception|Error|ERROR):\\s+(.*)$", "severity": 1, "message": 2 },
+        "background": {
+          "activatesOnStart": true,
+          "beginsPattern": "Generating\\.\\.\\.|Regenerating:",
+          "endsPattern": "Server running\\.\\.\\.|\\.\\.\\.done in"
+        }
+      }
+    },
+    {
+      "label": "Serve site with drafts",
+      "type": "shell",
+      "command": "bin/dev --drafts",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Serve site (clean rebuild)",
+      "type": "shell",
+      "command": "bin/dev --fresh",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Production build (like CI)",
+      "type": "shell",
+      "command": "JEKYLL_ENV=production bundle exec jekyll build --trace && npx --yes purgecss -c purgecss.config.js",
+      "problemMatcher": []
+    },
+    {
+      "label": "Refresh Substack RSS snapshot",
+      "type": "shell",
+      "command": "bin/refresh-rss",
+      "problemMatcher": []
+    },
+    {
+      "label": "Update Google Scholar citation counts",
+      "type": "shell",
+      "command": "python3 bin/update_scholar_citations.py",
+      "problemMatcher": []
+    }
+  ]
+}
