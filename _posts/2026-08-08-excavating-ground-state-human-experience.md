@@ -3,7 +3,7 @@ layout: distill
 title: Excavating ground-state human experience
 date: 2026-08-08
 description: An annotated reading of the books I finished in July 2026.
-tags: [fiction, service, profession, media, relationships, emotions, neuroscience]
+tags: [Fiction, Service, Profession, Media, Relationships, Emotions, Neuroscience]
 categories: Annotated-Readings
 giscus_comments: true
 thumbnail: assets/img/blog_post_images/08_2026/excavating-ground-state-human-experience.png
