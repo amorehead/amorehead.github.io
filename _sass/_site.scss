@@ -1,0 +1,30 @@
+// Site-specific styles for amorehead.github.io.
+// Loaded last by assets/css/main.scss (a local copy of al_folio_core's entry point
+// with one added `@use "site";` line; tracked in .al-folio-overrides.yml).
+
+// al_folio_cv 1.0.2 renders CV sections as Bootstrap list groups
+// (`ul.list-group > li.list-group-item`), but on the Tailwind-first v1 core those
+// classes are only styled by the optional bootstrap-compat plugin. Without these
+// rules each CV entry shows a stray bullet and loses its separator line.
+// Remove once al_folio_cv styles its own lists.
+.list-group {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.list-group-item {
+  border-bottom: 1px solid var(--global-divider-color);
+  padding: 0.5rem 0.75rem;
+}
+
+.list-group-flush .list-group-item:last-child {
+  border-bottom-width: 0;
+}
+
+// al_folio_core's generic `table:not(.table) td` rule adds a top border and padding
+// to every table cell, including the small date/location tables in CV entries.
+table.table-cv td {
+  border-top: 0;
+  padding: 0 0 0.25rem;
+}

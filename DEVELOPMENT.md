@@ -1,6 +1,6 @@
 # Local development
 
-How to preview and debug this site on your machine. (`INSTALL.md`, `CUSTOMIZE.md` and the other root docs are al-folio's upstream docs.)
+How to preview and debug this site on your machine. al-folio's own documentation is in [`docs/`](docs/README.md).
 
 ## One-time setup (macOS)
 
@@ -29,6 +29,8 @@ In VS Code, **Terminal → Run Build Task** (⇧⌘B) starts `bin/dev`. Other ta
 
 The first build is slow because ImageMagick generates the responsive image sizes. Later builds reuse them.
 
+The VS Code tasks and `bin/dev` also work on a fresh clone: `bin/dev` runs `bundle install` when gems are missing.
+
 ### Docker alternative
 
 `docker compose up` serves at http://localhost:8080 using al-folio's prebuilt image, so you don't need Ruby locally. It's slower to live-reload on macOS.
@@ -43,8 +45,32 @@ The first build is slow because ImageMagick generates the responsive image sizes
 
 Substack blocks feed requests from CI runners, so the blog reads posts from the committed `substack.rss` snapshot. This is set with `rss_file:` under `external_sources` in `_config.yml`.
 
-## Syncing with upstream al-folio
+## How the site is built (al-folio v1)
 
-The `upstream` remote points at https://github.com/alshedivat/al-folio. This site tracks the **v0.x** (Bootstrap/jQuery) line, last synced at upstream commit `196b029e` (2026-05-24, just before v1.0). Upstream v1.0+ is a ground-up rewrite into `al_*` plugin gems with a Tailwind runtime, so moving to it is a migration rather than a merge.
+al-folio v1 is a thin starter: layouts, includes, styles and feature scripts come from versioned gems (`theme: al_folio_core` plus the `al_*` plugins), not from files in this repo. To find where a feature lives, see [`docs/BOUNDARIES.md`](docs/BOUNDARIES.md). Two rules from [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) explain most "I changed it and nothing happened" cases:
 
-To pull in later upstream fixes, cherry-pick them selectively. For example: `git fetch upstream && git log upstream/main`, then `git cherry-pick -x <sha>`.
+- A plugin must be listed in **both** the `Gemfile` (`group :al_folio_plugins`) and `plugins:` in `_config.yml`. If it's in only one, it's silently inactive.
+- Features are gated by a site-wide flag and often by page front matter as well. When one is off, the feature renders nothing and gives no error.
+
+To customize a gem-owned template for this site only, copy it to the same path here (for example `_layouts/bib.liquid`). Your copy overrides the gem's. Then run `bundle exec al-folio upgrade overrides audit` and commit `.al-folio-overrides.yml`, so future gem updates flag drift. To read a gem's files, run `bundle info --path al_folio_core`.
+
+This site adds two small plugins of its own in `_plugins/`:
+
+- `ext-posts-local-rss.rb` adds the `rss_file:` option to `al_ext_posts` (see above).
+- `dev-csp-livereload.rb` relaxes the page's Content-Security-Policy in development builds only, so live reload can connect.
+
+## Upgrading al-folio
+
+The site is on al-folio **v1.2**. The `upstream` remote points at https://github.com/alshedivat/al-folio, and its release tags merge cleanly into this repo's history:
+
+```bash
+git fetch upstream --tags
+git checkout -b upgrade-al-folio-vX.Y
+git merge vX.Y                       # most changes are gem pins in Gemfile; content conflicts are rare
+bundle install
+bundle exec al-folio upgrade audit   # must report 0 blocking findings
+bundle exec al-folio upgrade overrides audit
+bin/dev                              # review home, publications, CV, blog, books, repositories
+```
+
+Read the release notes in `docs/releases/` first. The `Gemfile` pins exact gem versions, so `bundle update` alone won't upgrade anything. When merging, delete any demo content upstream adds, such as new sample posts and pages.
