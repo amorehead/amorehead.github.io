@@ -38,6 +38,12 @@
       "problemMatcher": []
     },
     {
+      "label": "al-folio upgrade audit",
+      "type": "shell",
+      "command": "bundle exec al-folio upgrade audit --no-fail && bundle exec al-folio upgrade overrides audit && rm -f al-folio-upgrade-report.md",
+      "problemMatcher": []
+    },
+    {
       "label": "Refresh Substack RSS snapshot",
       "type": "shell",
       "command": "bin/refresh-rss",

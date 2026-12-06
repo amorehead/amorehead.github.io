@@ -28,12 +28,9 @@
 @use "utilities";
 
 // Other specialized styles
-@use "distill";
-@use "cv";
 @use "tabs";
 @use "teachings";
 @use "typograms";
-@use "font-awesome/fontawesome";
-@use "font-awesome/brands";
-@use "font-awesome/solid";
-@use "font-awesome/regular";
+
+// Site-specific styles (not part of al_folio_core); see _sass/_site.scss
+@use "site";
