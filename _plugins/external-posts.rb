@@ -23,16 +23,26 @@ module ExternalPosts
     end
 
     def fetch_from_rss(site, src)
-      rss_file = './substack.rss'
-
-      if File.exist?(rss_file)
+      # If a local `rss_file` snapshot is configured, read the feed from disk instead of
+      # fetching it over HTTP (useful for feeds such as Substack that block CI runners).
+      # Refresh the snapshot with `bin/refresh-rss` (or `curl <rss_url> > <rss_file>`).
+      if src['rss_file']
+        rss_file = site.in_source_dir(src['rss_file'])
+        unless File.exist?(rss_file)
+          puts "Error: Failed to find RSS file #{src['rss_file']} for #{src['rss_url']}. Please generate it locally using the command `curl #{src['rss_url']} > #{src['rss_file']}` and try again."
+          return
+        end
         xml = File.read(rss_file)
       else
-        puts "Error: Failed to find RSS file #{rss_file} of #{src['rss_url']}. Please generate it locally using the command `curl #{src['rss_url']} > #{rss_file}` and try again."
+        xml = HTTParty.get(src['rss_url']).body
+      end
+      return if xml.nil?
+      begin
+        feed = Feedjira.parse(xml)
+      rescue StandardError => e
+        puts "Error parsing RSS feed from #{src['rss_file'] || src['rss_url']} - #{e.message}"
         return
       end
-
-      feed = Feedjira.parse(xml)
       process_entries(site, src, feed.entries)
     end
 
@@ -44,11 +54,11 @@ module ExternalPosts
           content: e.content,
           summary: e.summary,
           published: e.published
-        })
+        }, src)
       end
     end
 
-    def create_document(site, source_name, url, content)
+    def create_document(site, source_name, url, content, src = {})
       # check if title is composed only of whitespace or foreign characters
       if content[:title].gsub(/[^\w]/, '').strip.empty?
         # use the source name and last url segment as fallback
@@ -69,6 +79,15 @@ module ExternalPosts
       doc.data['description'] = content[:summary]
       doc.data['date'] = content[:published]
       doc.data['redirect'] = url
+      
+      # Apply default categories and tags from source configuration
+      if src['categories'] && src['categories'].is_a?(Array) && !src['categories'].empty?
+        doc.data['categories'] = src['categories']
+      end
+      if src['tags'] && src['tags'].is_a?(Array) && !src['tags'].empty?
+        doc.data['tags'] = src['tags']
+      end
+      
       doc.content = content[:content]
       site.collections['posts'].docs << doc
     end
@@ -78,7 +97,7 @@ module ExternalPosts
         puts "...fetching #{post['url']}"
         content = fetch_content_from_url(post['url'])
         content[:published] = parse_published_date(post['published_date'])
-        create_document(site, src['name'], post['url'], content)
+        create_document(site, src['name'], post['url'], content, src)
       end
     end
 

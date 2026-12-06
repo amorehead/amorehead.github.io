@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# Refresh the local RSS snapshots used by external_sources entries that set `rss_file`
+# in _config.yml (e.g. substack.rss). Commit the updated file(s) to publish new posts.
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+sources="$(ruby -ryaml -e '
+  cfg = YAML.load_file("_config.yml")
+  (cfg["external_sources"] || []).each do |s|
+    puts [s["rss_url"], s["rss_file"]].join("\t") if s["rss_url"] && s["rss_file"]
+  end
+')"
+
+if [[ -z "$sources" ]]; then
+    echo "No external_sources with both rss_url and rss_file in _config.yml; nothing to do."
+    exit 0
+fi
+
+while IFS=$'\t' read -r url file; do
+    echo "Fetching $url -> $file"
+    tmp="$(mktemp)"
+    if ! curl -fsSL --retry 2 "$url" -o "$tmp"; then
+        rm -f "$tmp"
+        echo "error: failed to download $url; kept the existing $file" >&2
+        exit 1
+    fi
+    if ! grep -q '<rss\|<feed' "$tmp"; then
+        rm -f "$tmp"
+        echo "error: $url did not return an RSS/Atom feed; kept the existing $file" >&2
+        exit 1
+    fi
+    mv "$tmp" "$file"
+    echo "  $(grep -o '<item>' "$file" | wc -l | tr -d ' ') items"
+done <<< "$sources"
+
+git --no-pager diff --stat -- $(cut -f2 <<< "$sources") 2>/dev/null || true

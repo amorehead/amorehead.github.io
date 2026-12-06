@@ -1,0 +1,143 @@
+metadata:
+  last_updated: '2026-12-05'
+papers:
+  IYHJU5EAAAAJ:2osOgNQ5qMEC:
+    citations: 0
+    title: Synthetic Biology Bicistronic Designs Support Gene Expression Equally Well in vitro and in vivo
+    year: '2020'
+  IYHJU5EAAAAJ:3s1wT3WcHBgC:
+    citations: 1
+    title: 'Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains'
+    year: '2026'
+  IYHJU5EAAAAJ:4DMP91E08xMC:
+    citations: 7
+    title: Accurate prediction of protein tertiary structural changes induced by single-site mutations with equivariant graph neural networks
+    year: '2023'
+  IYHJU5EAAAAJ:4JMBOYKVnBMC:
+    citations: 0
+    title: Geometric deep learning and generative modeling of 3D biomolecules
+    year: '2025'
+  IYHJU5EAAAAJ:4OULZ7Gr8RgC:
+    citations: 0
+    title: 'Choosing the Right Representations: Task-Aware Fusion for Multimodal Materials Language Models'
+    year: '2026'
+  IYHJU5EAAAAJ:4TOpqqG69KYC:
+    citations: 153
+    title: Unlocking de novo antibody design with generative artificial intelligence
+    year: '2023'
+  IYHJU5EAAAAJ:5nxA0vEk-isC:
+    citations: 5
+    title: Semi-supervised graph learning meets dimensionality reduction
+    year: '2023'
+  IYHJU5EAAAAJ:8k81kl-MbHgC:
+    citations: 52
+    title: 3D-equivariant graph neural networks for protein model quality assessment
+    year: '2023'
+  IYHJU5EAAAAJ:9ZlFYXVOiuMC:
+    citations: 11
+    title: "Protein structure accuracy estimation using geometry\u2010complete perceptron networks"
+    year: '2024'
+  IYHJU5EAAAAJ:9yKSN-GCB0IC:
+    citations: 52
+    title: Low cost gunshot detection using deep learning on the raspberry pi
+    year: '2019'
+  IYHJU5EAAAAJ:BqipwSGYUEgC:
+    citations: 12
+    title: 'Artificial intelligence methods for protein structure and interaction prediction: Recent advances and challenges'
+    year: '2026'
+  IYHJU5EAAAAJ:IWHjjKOFINEC:
+    citations: 65
+    title: Assessing the potential of deep learning for protein-ligand docking
+    year: '2025'
+  IYHJU5EAAAAJ:KlAtU1dfN6UC:
+    citations: 12
+    title: 'EGR: Equivariant graph refinement and assessment of 3D protein complex structures'
+    year: '2022'
+  IYHJU5EAAAAJ:M3ejUd6NZC8C:
+    citations: 164
+    title: Geometry-Complete Diffusion for 3D Molecule Generation and Optimization
+    year: '2023'
+  IYHJU5EAAAAJ:MXK_kJrjxJIC:
+    citations: 52
+    title: A Region-Based Deep Learning Approach to Automated Retail Checkout
+    year: '2022'
+  IYHJU5EAAAAJ:R3hNpaxXUhUC:
+    citations: 6
+    title: 'MegaFold: System-level optimizations for accelerating protein structure prediction models'
+    year: '2026'
+  IYHJU5EAAAAJ:Se3iqnhoufwC:
+    citations: 55
+    title: Geometric Transformers for Protein Interface Contact Prediction
+    year: '2022'
+  IYHJU5EAAAAJ:ULOm3_A8WrAC:
+    citations: 44
+    title: Geometry-Complete Perceptron Networks for 3D Molecular Graphs
+    year: '2024'
+  IYHJU5EAAAAJ:UebtZRa9Y70C:
+    citations: 16
+    title: High-Performance Deep Learning Toolbox for Genome-Scale Prediction of Protein Structure and Function
+    year: '2021'
+  IYHJU5EAAAAJ:Wp0gIr-vW9MC:
+    citations: 52
+    title: Towards Joint Sequence-Structure Generation of Nucleic Acid and Protein Complexes with SE(3)-Discrete Diffusion
+    year: '2023'
+  IYHJU5EAAAAJ:Zph67rFs4hoC:
+    citations: 10
+    title: 'DRLComplex: Reconstruction of protein quaternary structures using deep reinforcement learning'
+    year: '2023'
+  IYHJU5EAAAAJ:_Qo2XoVZTnwC:
+    citations: 18
+    title: Flow matching for generative modeling in bioinformatics and computational biology
+    year: '2025'
+  IYHJU5EAAAAJ:aqlVkmm33-oC:
+    citations: 106
+    title: 'Impact of AlphaFold on Structure Prediction of Protein Complexes: The CASP15-CAPRI Experiment'
+    year: '2023'
+  IYHJU5EAAAAJ:bEWYMUwI8FkC:
+    citations: 0
+    title: JVP Flash Attention
+    year: '2025'
+  IYHJU5EAAAAJ:blknAaTinKkC:
+    citations: 13
+    title: 'Zatom-1: Towards a Multimodal Foundation Model for 3D Molecules and Materials'
+    year: '2026'
+  IYHJU5EAAAAJ:dhFuZR0502QC:
+    citations: 95
+    title: 'gRNAde: Geometric Deep Learning for 3D RNA inverse design'
+    year: '2025'
+  IYHJU5EAAAAJ:hFOr9nPyWt4C:
+    citations: 43
+    title: 'FlowDock: Geometric Flow Matching for Generative Protein-Ligand Docking and Affinity Prediction'
+    year: '2025'
+  IYHJU5EAAAAJ:iH-uZ7U-co4C:
+    citations: 4
+    title: 'GCP-VQVAE: A Geometry-Complete Language for Protein 3D Structure'
+    year: '2025'
+  IYHJU5EAAAAJ:j3f4tGmQtD8C:
+    citations: 6
+    title: 'Topotein: Topological deep learning for protein representation learning'
+    year: '2025'
+  IYHJU5EAAAAJ:mB3voiENLucC:
+    citations: 10
+    title: Protein-ligand structure and affinity prediction in CASP16 using a geometric deep learning ensemble and flow matching
+    year: '2025'
+  IYHJU5EAAAAJ:mVmsd5A6BfQC:
+    citations: 41
+    title: Evaluating Representation Learning on the Protein Structure Universe
+    year: '2024'
+  IYHJU5EAAAAJ:qUcmZB5y_30C:
+    citations: 36
+    title: 'RNA-FrameFlow: Flow Matching for de novo 3D RNA Backbone Design'
+    year: '2025'
+  IYHJU5EAAAAJ:qxL8FJ1GzNcC:
+    citations: 37
+    title: A gated graph transformer for protein complex structure quality assessment and its performance in CASP15
+    year: '2023'
+  IYHJU5EAAAAJ:r0BpntZqJG4C:
+    citations: 8
+    title: Learning Inter-Atomic Potentials without Explicit Equivariance
+    year: '2025'
+  IYHJU5EAAAAJ:roLk4NBRz8UC:
+    citations: 44
+    title: 'DIPS-Plus: The Enhanced Database of Interacting Protein Structures for Interface Prediction'
+    year: '2023'
