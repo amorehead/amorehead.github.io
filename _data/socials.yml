@@ -5,7 +5,7 @@ cv_pdf: /assets/pdf/Alex_Morehead_CV.pdf # path to your CV PDF file
 dblp_url: https://dblp.org/pid/259/6116.html # your DBLP profile url
 email: alex.morehead@gmail.com # your email address
 github_username: amorehead # your GitHub user name
-ieee_id: 37088198199 # your ieeexplore.ieee.org/author/id
+# ieee_id: 37088198199 # your ieeexplore.ieee.org/author/id
 linkedin_username: alexmorehead # your LinkedIn user name
 orcid_id: 0000-0002-0586-6191 # your ORCID ID
 research_gate_profile: Alex-Morehead # your profile on ResearchGate
