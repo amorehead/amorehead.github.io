@@ -31,7 +31,7 @@ ninja.data = [{
             window.location.href = "/repositories/";
           },
         },{id: "nav-cv",
-          title: "cv",
+          title: "CV",
           description: "You can download the latest version of my resume/CV using the PDF download button.",
           section: "Navigation",
           handler: () => {
@@ -51,447 +51,458 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-reasoning-through-natural-language-and-latents",
-      
-        title: 'Reasoning through natural language and latents <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of October 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/reasoning-through-natural-language", "_blank");
-        
-      },
-    },{id: "post-roughly-we-go-into-that-good-night",
-      
-        title: "Roughly we go into that good night",
-      
-      description: "An annotated reading of the books I finished in October 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/roughly-we-go-into-that-good-night/";
-        
-      },
-    },{id: "post-climbing-science-s-many-scales",
-      
-        title: 'Climbing science’s many scales <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of September 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/climbing-sciences-many-scales", "_blank");
-        
-      },
-    },{id: "post-reading-into-historical-figures",
-      
-        title: "Reading into historical figures",
-      
-      description: "An annotated reading of the books I finished in September 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/reading-into-historical-figures/";
-        
-      },
-    },{id: "post-navigating-experiences-and-states",
-      
-        title: "Navigating experiences and states",
-      
-      description: "An annotated reading of the books I finished in August 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/navigating-experiences-and-states/";
-        
-      },
-    },{id: "post-unraveling-intelligence-across-systems",
-      
-        title: 'Unraveling intelligence across systems <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of August 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/unraveling-intelligence-across-systems", "_blank");
-        
-      },
-    },{id: "post-a-bittersweet-lesson-in-the-learning",
-      
-        title: 'A bittersweet lesson in the learning <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of July 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/a-bittersweet-lesson-in-the-learning", "_blank");
-        
-      },
-    },{id: "post-excavating-ground-state-human-experience",
-      
-        title: "Excavating ground-state human experience",
-      
-      description: "An annotated reading of the books I finished in July 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/excavating-ground-state-human-experience/";
-        
-      },
-    },{id: "post-paving-paths-between-tasks",
-      
-        title: 'Paving paths between tasks <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of June 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/paving-paths-between-tasks", "_blank");
-        
-      },
-    },{id: "post-a-look-at-many-industries-individuals-and-interests",
-      
-        title: "A look at many industries, individuals, and interests",
-      
-      description: "An annotated reading of the books I finished in June 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/a-look-at-many-industries-individuals-and-interests/";
-        
-      },
-    },{id: "post-self-supervising-science",
-      
-        title: 'Self-supervising science <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of May 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/self-supervising-science", "_blank");
-        
-      },
-    },{id: "post-a-life-spent-living",
-      
-        title: "A life spent living",
-      
-      description: "An annotated reading of the books I finished in May 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/a-life-spent-living/";
-        
-      },
-    },{id: "post-mixing-paradigms",
-      
-        title: 'Mixing paradigms <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of April 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/mixing-paradigms", "_blank");
-        
-      },
-    },{id: "post-bridging-worlds",
-      
-        title: "Bridging worlds",
-      
-      description: "An annotated reading of the books I finished in April 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/bridging-worlds/";
-        
-      },
-    },{id: "post-on-the-path-to-scientific-pretraining",
-      
-        title: 'On the path to scientific pretraining <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of March 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/on-the-path-to-scientific-pretraining", "_blank");
-        
-      },
-    },{id: "post-how-to-improve-0-001-daily",
-      
-        title: "How to improve 0.001% daily",
-      
-      description: "An annotated reading of the books I finished in March 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/how-to-improve-0-001-percent-daily/";
-        
-      },
-    },{id: "post-folding-and-generating-atoms-one-bit-at-a-time",
-      
-        title: 'Folding and generating atoms, one bit at a time <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "(Highly subjective) AI4Science highlights of February 2026",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/folding-and-generating-atoms-one", "_blank");
-        
-      },
-    },{id: "post-light-in-the-dark-stillness-in-the-waves",
-      
-        title: "Light in the dark, stillness in the waves",
-      
-      description: "An annotated reading of the books I finished in February 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/light-in-the-dark-stillness-in-the-waves/";
-        
-      },
-    },{id: "post-ai4science-the-why-and-the-how",
-      
-        title: 'AI4Science: The why and the how <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "Launching a series of thought pieces on the role of AI in scientific discovery",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/ai4science-the-why-and-the-how", "_blank");
-        
-      },
-    },{id: "post-coming-soon",
-      
-        title: 'Coming soon <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "This is AI4Science.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://amorehead.substack.com/p/coming-soon", "_blank");
-        
-      },
-    },{id: "post-conversing-with-self-and-others",
-      
-        title: "Conversing with self and others",
-      
-      description: "An annotated reading of the books I finished in January 2026.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/conversing-with-self-and-others/";
-        
-      },
-    },{id: "post-living-values",
-      
-        title: "Living values",
-      
-      description: "An annotated reading of the books I finished in December 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2026/living-values/";
-        
-      },
-    },{id: "post-on-metacognition",
-      
-        title: "On metacognition",
-      
-      description: "An annotated reading of the books I finished in November 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/on-metacognition/";
-        
-      },
-    },{id: "post-the-intersection-of-tools-introspection-and-discovery",
-      
-        title: "The intersection of tools, introspection, and discovery",
-      
-      description: "An annotated reading of the books I finished in October 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/the-intersection-of-tools-introspection-and-discovery/";
-        
-      },
-    },{id: "post-growing-with-people-and-plants",
-      
-        title: "Growing with people and plants",
-      
-      description: "An annotated reading of the books I finished in September 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/growing-with-people-and-plants/";
-        
-      },
-    },{id: "post-stories-of-time-experience-and-consumption",
-      
-        title: "Stories of time, experience, and consumption",
-      
-      description: "An annotated reading of the books I finished in August 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/stories-of-time-experience-and-consumption/";
-        
-      },
-    },{id: "post-what-do-we-value",
-      
-        title: "What do we value?",
-      
-      description: "An annotated reading of the books I finished in June &amp; July 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/what-do-we-value/";
-        
-      },
-    },{id: "post-distilling-creativity",
-      
-        title: "Distilling creativity",
-      
-      description: "An annotated reading of the books I finished in May 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/distilling-creativity/";
-        
-      },
-    },{id: "post-digging-in",
-      
-        title: "Digging in",
-      
-      description: "An annotated reading of the books I finished in April 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/digging-in/";
-        
-      },
-    },{id: "post-classics-to-spare",
-      
-        title: "Classics to spare",
-      
-      description: "An annotated reading of the books I finished in March 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/classics-to-spare/";
-        
-      },
-    },{id: "post-wellbeing-and-technopoly",
-      
-        title: "Wellbeing and technopoly",
-      
-      description: "An annotated reading of the books I finished in February 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/wellbeing-and-technopoly/";
-        
-      },
-    },{id: "post-slow-carb-and-sugar-rush-science",
-      
-        title: "Slow Carb and Sugar Rush Science",
-      
-      description: "A naive musing on the philosophy of scientific research and beyond.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/slow-carb-and-sugar-rush-science/";
-        
-      },
-    },{id: "post-the-principles-of-tomorrow",
-      
-        title: "The principles of tomorrow",
-      
-      description: "An annotated reading of the books I finished in January 2025.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/the-principles-of-tomorrow/";
-        
-      },
-    },{id: "post-starting-off-the-new-year",
-      
-        title: "Starting off the new year",
-      
-      description: "An annotated reading of the books I finished in December 2024.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2025/starting-off-the-new-year/";
-        
-      },
-    },{id: "post-free-to-be-creative",
-      
-        title: "Free to be creative",
-      
-      description: "An annotated reading of the books I finished in November 2024.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2024/free-to-be-creative/";
-        
-      },
-    },{id: "post-curious-characteristics",
-      
-        title: "Curious characteristics",
-      
-      description: "An annotated reading of the books I finished in October 2024.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2024/curious-characteristics/";
-        
-      },
-    },{id: "post-what-doesn-39-t-kill-an-everything-bagel-only-makes-it-stronger",
-      
-        title: "What doesn&#39;t kill an everything bagel only makes it stronger",
-      
-      description: "An annotated reading of the books I finished in August &amp; September 2024.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2024/the-antifragile-everything-bagel/";
-        
-      },
-    },{id: "post-is-that-a-well-dressed-black-swan-over-there",
-      
-        title: "Is that a (well-dressed) black swan over there?",
-      
-      description: "An annotated reading of the books I finished in July 2024.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2024/black-swans-anywhere/";
-        
-      },
-    },{id: "post-where-does-the-super-randomness-begin-and-end-and-do-alchemists-have-new-competition",
-      
-        title: "Where does the (super)randomness begin and end? And do alchemists have new competition?...",
-      
-      description: "An annotated reading of the books I finished in June 2024.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2024/super-random-alchemy/";
-        
-      },
-    },{id: "post-org-mode-changed-my-research-workflow",
-      
-        title: "Org Mode Changed My Research Workflow",
-      
-      description: "A high-level overview of my current personal setup with Emacs and Org Mode for research and task management.",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/blog/2020/org-changed-research/";
-        
-      },
-    },{id: "books-fooled-by-randomness-the-hidden-role-of-chance-in-life-and-in-the-markets",
+            },{id: "post-secure-or-sensible-paths-and-how-to-find-them",
+        
+          title: 'Secure or sensible paths and how to find them <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of November 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/secure-or-sensible-paths-and-how", "_blank");
+          
+        },
+      },{id: "post-reasoning-through-natural-language-and-latents",
+        
+          title: 'Reasoning through natural language and latents <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of October 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/reasoning-through-natural-language", "_blank");
+          
+        },
+      },{id: "post-roughly-we-go-into-that-good-night",
+        
+          title: "Roughly we go into that good night",
+        
+        description: "An annotated reading of the books I finished in October 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/roughly-we-go-into-that-good-night/";
+          
+        },
+      },{id: "post-climbing-science-s-many-scales",
+        
+          title: 'Climbing science’s many scales <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of September 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/climbing-sciences-many-scales", "_blank");
+          
+        },
+      },{id: "post-reading-into-historical-figures",
+        
+          title: "Reading into historical figures",
+        
+        description: "An annotated reading of the books I finished in September 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/reading-into-historical-figures/";
+          
+        },
+      },{id: "post-navigating-experiences-and-states",
+        
+          title: "Navigating experiences and states",
+        
+        description: "An annotated reading of the books I finished in August 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/navigating-experiences-and-states/";
+          
+        },
+      },{id: "post-unraveling-intelligence-across-systems",
+        
+          title: 'Unraveling intelligence across systems <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of August 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/unraveling-intelligence-across-systems", "_blank");
+          
+        },
+      },{id: "post-a-bittersweet-lesson-in-the-learning",
+        
+          title: 'A bittersweet lesson in the learning <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of July 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/a-bittersweet-lesson-in-the-learning", "_blank");
+          
+        },
+      },{id: "post-excavating-ground-state-human-experience",
+        
+          title: "Excavating ground-state human experience",
+        
+        description: "An annotated reading of the books I finished in July 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/excavating-ground-state-human-experience/";
+          
+        },
+      },{id: "post-paving-paths-between-tasks",
+        
+          title: 'Paving paths between tasks <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of June 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/paving-paths-between-tasks", "_blank");
+          
+        },
+      },{id: "post-a-look-at-many-industries-individuals-and-interests",
+        
+          title: "A look at many industries, individuals, and interests",
+        
+        description: "An annotated reading of the books I finished in June 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/a-look-at-many-industries-individuals-and-interests/";
+          
+        },
+      },{id: "post-self-supervising-science",
+        
+          title: 'Self-supervising science <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of May 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/self-supervising-science", "_blank");
+          
+        },
+      },{id: "post-a-life-spent-living",
+        
+          title: "A life spent living",
+        
+        description: "An annotated reading of the books I finished in May 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/a-life-spent-living/";
+          
+        },
+      },{id: "post-mixing-paradigms",
+        
+          title: 'Mixing paradigms <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of April 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/mixing-paradigms", "_blank");
+          
+        },
+      },{id: "post-bridging-worlds",
+        
+          title: "Bridging worlds",
+        
+        description: "An annotated reading of the books I finished in April 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/bridging-worlds/";
+          
+        },
+      },{id: "post-on-the-path-to-scientific-pretraining",
+        
+          title: 'On the path to scientific pretraining <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of March 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/on-the-path-to-scientific-pretraining", "_blank");
+          
+        },
+      },{id: "post-how-to-improve-0-001-daily",
+        
+          title: "How to improve 0.001% daily",
+        
+        description: "An annotated reading of the books I finished in March 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/how-to-improve-0-001-percent-daily/";
+          
+        },
+      },{id: "post-folding-and-generating-atoms-one-bit-at-a-time",
+        
+          title: 'Folding and generating atoms, one bit at a time <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "(Highly subjective) AI4Science highlights of February 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/folding-and-generating-atoms-one", "_blank");
+          
+        },
+      },{id: "post-light-in-the-dark-stillness-in-the-waves",
+        
+          title: "Light in the dark, stillness in the waves",
+        
+        description: "An annotated reading of the books I finished in February 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/light-in-the-dark-stillness-in-the-waves/";
+          
+        },
+      },{id: "post-ai4science-the-why-and-the-how",
+        
+          title: 'AI4Science: The why and the how <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "Launching a series of thought pieces on the role of AI in scientific discovery",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/ai4science-the-why-and-the-how", "_blank");
+          
+        },
+      },{id: "post-coming-soon",
+        
+          title: 'Coming soon <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "This is AI4Science.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://amorehead.substack.com/p/coming-soon", "_blank");
+          
+        },
+      },{id: "post-conversing-with-self-and-others",
+        
+          title: "Conversing with self and others",
+        
+        description: "An annotated reading of the books I finished in January 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/conversing-with-self-and-others/";
+          
+        },
+      },{id: "post-living-values",
+        
+          title: "Living values",
+        
+        description: "An annotated reading of the books I finished in December 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/living-values/";
+          
+        },
+      },{id: "post-on-metacognition",
+        
+          title: "On metacognition",
+        
+        description: "An annotated reading of the books I finished in November 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/on-metacognition/";
+          
+        },
+      },{id: "post-the-intersection-of-tools-introspection-and-discovery",
+        
+          title: "The intersection of tools, introspection, and discovery",
+        
+        description: "An annotated reading of the books I finished in October 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/the-intersection-of-tools-introspection-and-discovery/";
+          
+        },
+      },{id: "post-growing-with-people-and-plants",
+        
+          title: "Growing with people and plants",
+        
+        description: "An annotated reading of the books I finished in September 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/growing-with-people-and-plants/";
+          
+        },
+      },{id: "post-stories-of-time-experience-and-consumption",
+        
+          title: "Stories of time, experience, and consumption",
+        
+        description: "An annotated reading of the books I finished in August 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/stories-of-time-experience-and-consumption/";
+          
+        },
+      },{id: "post-what-do-we-value",
+        
+          title: "What do we value?",
+        
+        description: "An annotated reading of the books I finished in June &amp; July 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/what-do-we-value/";
+          
+        },
+      },{id: "post-distilling-creativity",
+        
+          title: "Distilling creativity",
+        
+        description: "An annotated reading of the books I finished in May 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/distilling-creativity/";
+          
+        },
+      },{id: "post-digging-in",
+        
+          title: "Digging in",
+        
+        description: "An annotated reading of the books I finished in April 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/digging-in/";
+          
+        },
+      },{id: "post-classics-to-spare",
+        
+          title: "Classics to spare",
+        
+        description: "An annotated reading of the books I finished in March 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/classics-to-spare/";
+          
+        },
+      },{id: "post-wellbeing-and-technopoly",
+        
+          title: "Wellbeing and technopoly",
+        
+        description: "An annotated reading of the books I finished in February 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/wellbeing-and-technopoly/";
+          
+        },
+      },{id: "post-slow-carb-and-sugar-rush-science",
+        
+          title: "Slow Carb and Sugar Rush Science",
+        
+        description: "A naive musing on the philosophy of scientific research and beyond.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/slow-carb-and-sugar-rush-science/";
+          
+        },
+      },{id: "post-the-principles-of-tomorrow",
+        
+          title: "The principles of tomorrow",
+        
+        description: "An annotated reading of the books I finished in January 2025.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/the-principles-of-tomorrow/";
+          
+        },
+      },{id: "post-starting-off-the-new-year",
+        
+          title: "Starting off the new year",
+        
+        description: "An annotated reading of the books I finished in December 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/starting-off-the-new-year/";
+          
+        },
+      },{id: "post-free-to-be-creative",
+        
+          title: "Free to be creative",
+        
+        description: "An annotated reading of the books I finished in November 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/free-to-be-creative/";
+          
+        },
+      },{id: "post-curious-characteristics",
+        
+          title: "Curious characteristics",
+        
+        description: "An annotated reading of the books I finished in October 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/curious-characteristics/";
+          
+        },
+      },{id: "post-what-doesn-39-t-kill-an-everything-bagel-only-makes-it-stronger",
+        
+          title: "What doesn&#39;t kill an everything bagel only makes it stronger",
+        
+        description: "An annotated reading of the books I finished in August &amp; September 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/the-antifragile-everything-bagel/";
+          
+        },
+      },{id: "post-is-that-a-well-dressed-black-swan-over-there",
+        
+          title: "Is that a (well-dressed) black swan over there?",
+        
+        description: "An annotated reading of the books I finished in July 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/black-swans-anywhere/";
+          
+        },
+      },{id: "post-where-does-the-super-randomness-begin-and-end-and-do-alchemists-have-new-competition",
+        
+          title: "Where does the (super)randomness begin and end? And do alchemists have new competition?...",
+        
+        description: "An annotated reading of the books I finished in June 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/super-random-alchemy/";
+          
+        },
+      },{id: "post-org-mode-changed-my-research-workflow",
+        
+          title: "Org Mode Changed My Research Workflow",
+        
+        description: "A high-level overview of my current personal setup with Emacs and Org Mode for research and task management.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2020/org-changed-research/";
+          
+        },
+      },{id: "books-fooled-by-randomness-the-hidden-role-of-chance-in-life-and-in-the-markets",
           title: 'Fooled by Randomness: The Hidden Role of Chance in Life and in the...',
           description: "",
           section: "Books",handler: () => {
@@ -1164,6 +1175,13 @@ ninja.data = [{
           title: 'One paper accepted by Nature Machine Intelligence :sparkles:',
           description: "",
           section: "News",},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Alex_Morehead_CV.pdf", "_blank");
+        },
+      },{
         id: 'social-dblp',
         title: 'DBLP',
         section: 'Socials',
@@ -1183,13 +1201,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/amorehead", "_blank");
-        },
-      },{
-        id: 'social-ieee',
-        title: 'IEEE Xplore',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://ieeexplore.ieee.org/author/37088198199/", "_blank");
         },
       },{
         id: 'social-linkedin',
