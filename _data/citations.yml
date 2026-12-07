@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-05'
+  last_updated: '2026-12-07'
 papers:
   IYHJU5EAAAAJ:2osOgNQ5qMEC:
     citations: 0
@@ -22,7 +22,7 @@ papers:
     title: 'Choosing the Right Representations: Task-Aware Fusion for Multimodal Materials Language Models'
     year: '2026'
   IYHJU5EAAAAJ:4TOpqqG69KYC:
-    citations: 153
+    citations: 154
     title: Unlocking de novo antibody design with generative artificial intelligence
     year: '2023'
   IYHJU5EAAAAJ:5nxA0vEk-isC:
@@ -46,7 +46,7 @@ papers:
     title: 'Artificial intelligence methods for protein structure and interaction prediction: Recent advances and challenges'
     year: '2026'
   IYHJU5EAAAAJ:IWHjjKOFINEC:
-    citations: 65
+    citations: 66
     title: Assessing the potential of deep learning for protein-ligand docking
     year: '2025'
   IYHJU5EAAAAJ:KlAtU1dfN6UC:
@@ -90,7 +90,7 @@ papers:
     title: Flow matching for generative modeling in bioinformatics and computational biology
     year: '2025'
   IYHJU5EAAAAJ:aqlVkmm33-oC:
-    citations: 106
+    citations: 107
     title: 'Impact of AlphaFold on Structure Prediction of Protein Complexes: The CASP15-CAPRI Experiment'
     year: '2023'
   IYHJU5EAAAAJ:bEWYMUwI8FkC:
