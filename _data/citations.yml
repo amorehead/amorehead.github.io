@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-14'
 papers:
   IYHJU5EAAAAJ:2osOgNQ5qMEC:
     citations: 0
@@ -22,7 +22,7 @@ papers:
     title: 'Choosing the Right Representations: Task-Aware Fusion for Multimodal Materials Language Models'
     year: '2026'
   IYHJU5EAAAAJ:4TOpqqG69KYC:
-    citations: 154
+    citations: 153
     title: Unlocking de novo antibody design with generative artificial intelligence
     year: '2023'
   IYHJU5EAAAAJ:5nxA0vEk-isC:
@@ -54,11 +54,11 @@ papers:
     title: 'EGR: Equivariant graph refinement and assessment of 3D protein complex structures'
     year: '2022'
   IYHJU5EAAAAJ:M3ejUd6NZC8C:
-    citations: 164
+    citations: 166
     title: Geometry-Complete Diffusion for 3D Molecule Generation and Optimization
     year: '2023'
   IYHJU5EAAAAJ:MXK_kJrjxJIC:
-    citations: 52
+    citations: 53
     title: A Region-Based Deep Learning Approach to Automated Retail Checkout
     year: '2022'
   IYHJU5EAAAAJ:R3hNpaxXUhUC:
@@ -70,7 +70,7 @@ papers:
     title: Geometric Transformers for Protein Interface Contact Prediction
     year: '2022'
   IYHJU5EAAAAJ:ULOm3_A8WrAC:
-    citations: 44
+    citations: 45
     title: Geometry-Complete Perceptron Networks for 3D Molecular Graphs
     year: '2024'
   IYHJU5EAAAAJ:UebtZRa9Y70C:
@@ -102,7 +102,7 @@ papers:
     title: 'Zatom-1: Towards a Multimodal Foundation Model for 3D Molecules and Materials'
     year: '2026'
   IYHJU5EAAAAJ:dhFuZR0502QC:
-    citations: 95
+    citations: 96
     title: 'gRNAde: Geometric Deep Learning for 3D RNA inverse design'
     year: '2025'
   IYHJU5EAAAAJ:hFOr9nPyWt4C:
@@ -122,7 +122,7 @@ papers:
     title: Protein-ligand structure and affinity prediction in CASP16 using a geometric deep learning ensemble and flow matching
     year: '2025'
   IYHJU5EAAAAJ:mVmsd5A6BfQC:
-    citations: 41
+    citations: 43
     title: Evaluating Representation Learning on the Protein Structure Universe
     year: '2024'
   IYHJU5EAAAAJ:qUcmZB5y_30C:
@@ -141,3 +141,7 @@ papers:
     citations: 44
     title: 'DIPS-Plus: The Enhanced Database of Interacting Protein Structures for Interface Prediction'
     year: '2023'
+  IYHJU5EAAAAJ:yD5IFk8b50cC:
+    citations: 1
+    title: 'BioinfoMachineLearning/PoseBench: v1. 1.0'
+    year: '2025'
