@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-14'
+  last_updated: '2026-12-16'
 papers:
   IYHJU5EAAAAJ:2osOgNQ5qMEC:
     citations: 0
@@ -46,7 +46,7 @@ papers:
     title: 'Artificial intelligence methods for protein structure and interaction prediction: Recent advances and challenges'
     year: '2026'
   IYHJU5EAAAAJ:IWHjjKOFINEC:
-    citations: 66
+    citations: 65
     title: Assessing the potential of deep learning for protein-ligand docking
     year: '2025'
   IYHJU5EAAAAJ:KlAtU1dfN6UC:
@@ -54,7 +54,7 @@ papers:
     title: 'EGR: Equivariant graph refinement and assessment of 3D protein complex structures'
     year: '2022'
   IYHJU5EAAAAJ:M3ejUd6NZC8C:
-    citations: 166
+    citations: 167
     title: Geometry-Complete Diffusion for 3D Molecule Generation and Optimization
     year: '2023'
   IYHJU5EAAAAJ:MXK_kJrjxJIC:
@@ -89,8 +89,12 @@ papers:
     citations: 18
     title: Flow matching for generative modeling in bioinformatics and computational biology
     year: '2025'
+  IYHJU5EAAAAJ:a0OBvERweLwC:
+    citations: 0
+    title: 'MegaFold: Efficient Training of Next-Generation 3D Attention Protein Models on Cross-Platform GPUs'
+    year: '2026'
   IYHJU5EAAAAJ:aqlVkmm33-oC:
-    citations: 107
+    citations: 108
     title: 'Impact of AlphaFold on Structure Prediction of Protein Complexes: The CASP15-CAPRI Experiment'
     year: '2023'
   IYHJU5EAAAAJ:bEWYMUwI8FkC:
@@ -126,7 +130,7 @@ papers:
     title: Evaluating Representation Learning on the Protein Structure Universe
     year: '2024'
   IYHJU5EAAAAJ:qUcmZB5y_30C:
-    citations: 36
+    citations: 35
     title: 'RNA-FrameFlow: Flow Matching for de novo 3D RNA Backbone Design'
     year: '2025'
   IYHJU5EAAAAJ:qxL8FJ1GzNcC:
