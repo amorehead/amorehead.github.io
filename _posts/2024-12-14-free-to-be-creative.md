@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/12_2024/free-to-be-creative.png
 This month's books center on the idea of learning, the creative process, and how to design one's life around fulfillment. You know, simple topics. ¯\_(ツ)_/¯
 
 ## Books Read in November 2024
+
 1. Ultralearning
 2. Free to Focus
 3. Creativity
@@ -56,7 +57,7 @@ Inevitably, [Naval](https://en.wikipedia.org/wiki/Naval_Ravikant) would show up 
 
 ## Finally, something that's not self-help
 
-This monthly reading list would be remiss without including at least one classic sci-fi book, namely the Hugo award-winning [Hyperion](https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)). In this first entry of the two-part series, Dan Simmons weaves an intricate web of character arcs and backstories into a singular narrative that compels readers to plow through its pages (or at least it did for me). I will say, I felt the ending of this entry was too abrupt for my taste, but at least the follow-up work picks up almost exactly where the first book concludes. If you like time-altering sci-fi narratives, you should consider adding this series to your reading queue.
+This monthly reading list would be remiss without including at least one classic sci-fi book, namely the Hugo award-winning [Hyperion](<https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)>). In this first entry of the two-part series, Dan Simmons weaves an intricate web of character arcs and backstories into a singular narrative that compels readers to plow through its pages (or at least it did for me). I will say, I felt the ending of this entry was too abrupt for my taste, but at least the follow-up work picks up almost exactly where the first book concludes. If you like time-altering sci-fi narratives, you should consider adding this series to your reading queue.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/12_2024/hyperion.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}

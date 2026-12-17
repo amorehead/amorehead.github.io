@@ -11,10 +11,10 @@ buy_link:
 started: 2026-05-01
 finished: 2026-05-28
 date: 2026-05-28
-released: 
+released:
 stars: 4.5
-goodreads_review: 
+goodreads_review:
 status: Finished
 ---
 
-The [Parable of the Talents](https://en.wikipedia.org/wiki/Parable_of_the_Talents_(novel)) picks up right where Parable of the Sower leaves off, completing Lauren Olamina's story arc by illustrating how she spends the rest of her days building and rebuilding her spiritual community, Earthseed. Interwoven with this narrative are short journal entries written posthumously by Lauren's daughter, in which an outside and critical perspective on Earthseed is boldly shared. This book achieves a rare feat: threading the needle between science fiction, philosophy, geopolitics, and (now) historical fiction.
+The [Parable of the Talents](<https://en.wikipedia.org/wiki/Parable_of_the_Talents_(novel)>) picks up right where Parable of the Sower leaves off, completing Lauren Olamina's story arc by illustrating how she spends the rest of her days building and rebuilding her spiritual community, Earthseed. Interwoven with this narrative are short journal entries written posthumously by Lauren's daughter, in which an outside and critical perspective on Earthseed is boldly shared. This book achieves a rare feat: threading the needle between science fiction, philosophy, geopolitics, and (now) historical fiction.

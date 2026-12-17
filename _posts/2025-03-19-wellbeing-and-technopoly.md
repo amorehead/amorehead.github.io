@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/03_2025/wellbeing-and-technopoly.webp
 This month's book selection mixes the themes of wellbeing, love, and technology, with a focus on how they intersect in our lives.
 
 ## Books Read in Februrary 2025
+
 1. Amusing Ourselves to Death
 2. Attached
 3. Technopoly

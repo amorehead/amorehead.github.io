@@ -16,13 +16,14 @@ thumbnail: assets/img/blog_post_images/10_2025/growing-with-people-and-plants.pn
 As the weather outside gets colder, this month's reading selection should warm up our thoughts.
 
 ## Books Read in September 2025
+
 1. Good to Great
 2. How to Change Your Mind
 3. Nonviolent Communication
 
 ## Outlasting your initial success
 
-[Good to Great](https://en.wikipedia.org/wiki/Good_to_Great) exemplifies curiosity-driven scientific inquiry into economic patterns. If you have found yourself wondering why some companies achieve *longevity velocity* and seemingly revitalize themselves decade over decade while others struggle to live up to their past successes, this book offers some keen hypotheses with data to support them. Despite the age of the book since its first release, its primary principles regarding "level-5 leadership" and "first who, then what" will likely stand the test of time.
+[Good to Great](https://en.wikipedia.org/wiki/Good_to_Great) exemplifies curiosity-driven scientific inquiry into economic patterns. If you have found yourself wondering why some companies achieve _longevity velocity_ and seemingly revitalize themselves decade over decade while others struggle to live up to their past successes, this book offers some keen hypotheses with data to support them. Despite the age of the book since its first release, its primary principles regarding "level-5 leadership" and "first who, then what" will likely stand the test of time.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/10_2025/good-to-great.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}

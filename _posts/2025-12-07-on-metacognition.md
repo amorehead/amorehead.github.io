@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/12_2025/on-metacognition.png
 Let's dive right into November's reading list.
 
 ## Books Read in November 2025
+
 1. Walden
 2. Brave New World
 3. The Eden Express

@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/04_2025/classics-to-spare.jpeg
 For March 2025, most of my reading list focused on nonfiction, but that may change in the near future.
 
 ## Books Read in March 2025
+
 1. The Stranger
 2. The Hidden Life of Trees
 3. The Four Agreements
@@ -25,7 +26,7 @@ For March 2025, most of my reading list focused on nonfiction, but that may chan
 
 ## 20th century classic
 
-The first half of [The Stranger](https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)) by Albert Camus read to me like an autobiography of a working class French professional struggling to grasp a strong sense of meaning and resolve in their life. The second half of The Stranger took a bizarre turn into public psychopathologizing and group think, highlighting for readers the absurdity of the public's desire to assume moral superiority over the inner workings the protagonist's mind. It's hard to imagine a 20th century novel with as much of an existential twist as the one developed in this book.
+The first half of [The Stranger](<https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)>) by Albert Camus read to me like an autobiography of a working class French professional struggling to grasp a strong sense of meaning and resolve in their life. The second half of The Stranger took a bizarre turn into public psychopathologizing and group think, highlighting for readers the absurdity of the public's desire to assume moral superiority over the inner workings the protagonist's mind. It's hard to imagine a 20th century novel with as much of an existential twist as the one developed in this book.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/04_2025/the-stranger.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -33,7 +34,7 @@ The first half of [The Stranger](https://en.wikipedia.org/wiki/The_Stranger_(Cam
 
 ## Delightful, clever, and abundant
 
-I happened upon this book based on an algo's recommendation, and goodness, did it *not* disappoint. At first, I was worried it would read like a dry version of a Planet Earth documentary. Fortunately, the author (Peter Wohlleben) of [The Hidden Life of Trees: What They Feel, How They Communicate](https://www.peterwohllebenbooks.com/the-hidden-life-of-trees) knows how to ground readers in relation to the world around them. Learning how trees care for each other in parent-child and neighor-neighbor relationships reveals that seemingly simple plants in our everyday surroundings communicate with each other and other (e.g., fungal) species intricately and meticulously to maintain the ecological balance of a habitat.
+I happened upon this book based on an algo's recommendation, and goodness, did it _not_ disappoint. At first, I was worried it would read like a dry version of a Planet Earth documentary. Fortunately, the author (Peter Wohlleben) of [The Hidden Life of Trees: What They Feel, How They Communicate](https://www.peterwohllebenbooks.com/the-hidden-life-of-trees) knows how to ground readers in relation to the world around them. Learning how trees care for each other in parent-child and neighor-neighbor relationships reveals that seemingly simple plants in our everyday surroundings communicate with each other and other (e.g., fungal) species intricately and meticulously to maintain the ecological balance of a habitat.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/04_2025/the-hidden-life-of-trees.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -70,6 +71,5 @@ In [The Coddling of the American Mind](https://www.thecoddling.com/), Greg Lukia
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/04_2025/the-coddling-of-the-american-mind.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 </div>
-
 
 **Alex**

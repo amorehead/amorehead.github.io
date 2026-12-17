@@ -11,9 +11,9 @@ buy_link:
 started: 2025-10-01
 finished: 2025-10-28
 date: 2025-10-28
-released: 
+released:
 stars: 4
-goodreads_review: 
+goodreads_review:
 status: Finished
 ---
 

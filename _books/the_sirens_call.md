@@ -11,10 +11,10 @@ buy_link:
 started: 2025-06-01
 finished: 2025-06-28
 date: 2025-06-28
-released: 
+released:
 stars: 4
-goodreads_review: 
+goodreads_review:
 status: Finished
 ---
 
-What is the most valuable resource in one's possession? Many answers are reasonable, yet today an answer has overwhelmingly emerged: *attention*. What you allocate your time and energy (i.e., your attention) to, in many ways, defines what you value most by revealing what you are willing to sacrifice in exchange for that attention stimulus. [The Sirens' Call](https://sirenscallbook.com/) paints this picture in clear terms for a broad readership, in a way that couldn't be more timely.
+What is the most valuable resource in one's possession? Many answers are reasonable, yet today an answer has overwhelmingly emerged: _attention_. What you allocate your time and energy (i.e., your attention) to, in many ways, defines what you value most by revealing what you are willing to sacrifice in exchange for that attention stimulus. [The Sirens' Call](https://sirenscallbook.com/) paints this picture in clear terms for a broad readership, in a way that couldn't be more timely.

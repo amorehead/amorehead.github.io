@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/07_2026/a-look-at-many-industries-individ
 </div>
 
 ## Books Read in June 2026
+
 1. Blood, Sweat, and Pixels
 2. A Mind at Play
 3. Beyond Shame
@@ -28,7 +29,7 @@ thumbnail: assets/img/blog_post_images/07_2026/a-look-at-many-industries-individ
   {% include figure.liquid path="assets/img/blog_post_images/07_2026/blood-sweat-and-pixels.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 </div>
 
-Ever wanted to know how video games are made (like, really transformed into those titles you can't stop playing or thinking about)? [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234?lv=shuf&channelId=500&plpRedirect=mhFallback) provides many stories of how iconic video game titles, such as Stardew Valley, came to be what they are today (i.e., a landmark in the industry). Passion surely fuels much of the industry, yet one also has to wonder whether chronic overwork (e.g., *unpaid* late night and weekend work hours) is simply a function of poor management common in game development firms or instead a necessary evil en route to a creative masterpiece? Time (and therapy) will probably provide a clearer answer as new generations of developers share their stories.
+Ever wanted to know how video games are made (like, really transformed into those titles you can't stop playing or thinking about)? [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234?lv=shuf&channelId=500&plpRedirect=mhFallback) provides many stories of how iconic video game titles, such as Stardew Valley, came to be what they are today (i.e., a landmark in the industry). Passion surely fuels much of the industry, yet one also has to wonder whether chronic overwork (e.g., _unpaid_ late night and weekend work hours) is simply a function of poor management common in game development firms or instead a necessary evil en route to a creative masterpiece? Time (and therapy) will probably provide a clearer answer as new generations of developers share their stories.
 
 ## Reconstructing skillful patterns
 
@@ -68,7 +69,7 @@ Like Shannon, Feynman was a curious character who cannot be easily encapsulated 
   {% include figure.liquid path="assets/img/blog_post_images/07_2026/nobodys-girl.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 </div>
 
-A tale not for the weary of heart, [Nobody's Girl](https://en.wikipedia.org/wiki/Nobody%27s_Girl_(memoir)) catalogues the journey of Virginia Roberts Giuffre through sex trafficing and, ultimately, through Jeffrey Epstein's inner circle of human exploitation. Embedded throughout the book are glimpses of Virginia's psychosocial processing of these events in realtime and how they impacted her life well into adulthood. Many prominent figures' names appear in the book, while others remain elusive. Currently, it is unclear what impact (if any) the latter (unnamed) figures had on Virginia's tragic passing not long before this book was published.
+A tale not for the weary of heart, [Nobody's Girl](<https://en.wikipedia.org/wiki/Nobody%27s_Girl_(memoir)>) catalogues the journey of Virginia Roberts Giuffre through sex trafficing and, ultimately, through Jeffrey Epstein's inner circle of human exploitation. Embedded throughout the book are glimpses of Virginia's psychosocial processing of these events in realtime and how they impacted her life well into adulthood. Many prominent figures' names appear in the book, while others remain elusive. Currently, it is unclear what impact (if any) the latter (unnamed) figures had on Virginia's tragic passing not long before this book was published.
 
 ## History meets fantasy, with the mechanics of magic
 

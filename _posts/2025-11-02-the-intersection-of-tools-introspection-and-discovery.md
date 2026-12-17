@@ -16,14 +16,15 @@ thumbnail: assets/img/blog_post_images/11_2025/the-intersection-of-tools-introsp
 Fall plans are in motion, leaves are rustling, and (honestly) I've got no idea how to thread the needle of coherence in this month's reading list. But who said the books you read have to be homogeneous in topic or philosophy? I certainly don't subscribe to that ideology, as you can probably already tell.
 
 ## Books Read in October 2025
+
 1. Leonardo da Vinci
-3. Play It Away
-4. I'm Glad My Mom Died
-5. Tools of Titans
+2. Play It Away
+3. I'm Glad My Mom Died
+4. Tools of Titans
 
 ## Polymathic peops (pronounced "peeps")
 
-I've read many other titles by Walter Isaacson before, yet [this one](https://en.wikipedia.org/wiki/Leonardo_da_Vinci_(Isaacson_book)) stands out as the most detailed (even sometimes *literal*) dissection of the interests of one of history's greatest polymaths. If you can say one thing with certainty about Leonardo (of Vinci), it's that he knew what he was curious about and was relentless in his pursuit of knowledge and the necessary skills to satisfy those curiosities. I think this latter point is important to emphasize, because it is a pattern we can all emulate to some degree in our lives: identifying tasks we are good at and for which we would enjoy honing our skills further. Perhaps not coincidentally, this idea ties right into Cal Newport's discussion of "knowledge work" in *So Good They Can't Ignore You* and *Slow Productivity*. But I think it's also worth noting that Leonardo, as a true artist *and* scientist, sometimes was interested in a topic for the sake of discovery and nothing else. To me, that's a trait that's also something worth importing into our everyday lives, with a true Leonardo-style litmus test: "Can you describe the tongue of a woodpecker"?
+I've read many other titles by Walter Isaacson before, yet [this one](<https://en.wikipedia.org/wiki/Leonardo_da_Vinci_(Isaacson_book)>) stands out as the most detailed (even sometimes _literal_) dissection of the interests of one of history's greatest polymaths. If you can say one thing with certainty about Leonardo (of Vinci), it's that he knew what he was curious about and was relentless in his pursuit of knowledge and the necessary skills to satisfy those curiosities. I think this latter point is important to emphasize, because it is a pattern we can all emulate to some degree in our lives: identifying tasks we are good at and for which we would enjoy honing our skills further. Perhaps not coincidentally, this idea ties right into Cal Newport's discussion of "knowledge work" in _So Good They Can't Ignore You_ and _Slow Productivity_. But I think it's also worth noting that Leonardo, as a true artist _and_ scientist, sometimes was interested in a topic for the sake of discovery and nothing else. To me, that's a trait that's also something worth importing into our everyday lives, with a true Leonardo-style litmus test: "Can you describe the tongue of a woodpecker"?
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/11_2025/leonardo-da-vinci.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -47,7 +48,7 @@ Jennette McCurdy's memoir [I'm Glad My Mom Died](https://en.wikipedia.org/wiki/I
 
 ## Many lives, many lessons
 
-As a callback to *Play It Away*, Tim Ferriss' book [Tools of Titans](https://www.amazon.com/Tools-Titans-Billionaires-World-Class-Performers/dp/1328683788) serves as both a support and a counterweight to Charlie Hoehn's writings, in that it provides several case studies of sustainable as well as borderline disfunctional personal and professional routines that have helped others yield unordinary results in business, art, science, and beyond. There are many conflicting "lessons of life" that emerge from this book, but to me this reflects the nonlinearity of life rather than any particular shortcoming of this book. I'd rather a book simply present many of the personal stories of what has worked in the past to create impact, which is what this one does well. However, one reocurring theme that does emerge from the book is the importance of mindfulness. Without it, it's hard to imagine many of the interviewees would have been able to execute the vision of what they wanted to create.
+As a callback to _Play It Away_, Tim Ferriss' book [Tools of Titans](https://www.amazon.com/Tools-Titans-Billionaires-World-Class-Performers/dp/1328683788) serves as both a support and a counterweight to Charlie Hoehn's writings, in that it provides several case studies of sustainable as well as borderline disfunctional personal and professional routines that have helped others yield unordinary results in business, art, science, and beyond. There are many conflicting "lessons of life" that emerge from this book, but to me this reflects the nonlinearity of life rather than any particular shortcoming of this book. I'd rather a book simply present many of the personal stories of what has worked in the past to create impact, which is what this one does well. However, one reocurring theme that does emerge from the book is the importance of mindfulness. Without it, it's hard to imagine many of the interviewees would have been able to execute the vision of what they wanted to create.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/11_2025/tools-of-titans.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}

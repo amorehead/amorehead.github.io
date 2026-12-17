@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/05_2025/digging-in.png
 April 2025, as busy as it may have been for me, was a surprisingly productive month of reading, ranging from terror management theory to sacred texts. I hope you enjoy this month's list!
 
 ## Books Read in April 2025
+
 1. The Worm at the Core
 2. Blink
 3. Talking to Strangers

@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/04_2026/how-to-improve-0-001-percent-dail
 </div>
 
 ## Books Read in March 2026
+
 1. Behave
 2. Wisdom Takes Work
 3. Source Code
@@ -41,7 +42,7 @@ Are some people born wiser than others? Or can we cultivate wisdom considerably?
   {% include figure.liquid path="assets/img/blog_post_images/04_2026/source-code.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 </div>
 
-Bill Gates opens up about his childhood experiences and the stories behind building Microsoft in his new memoir "Source Code". I particularly appreciated his post-Microsoft reflections on how emotional acuity and maturity didn't come naturally to him early on in his career, and specifically that he *had to work on it* over the coming decades. Like Holiday writes about, wisdom takes work, and Bill Gates seems to agree.
+Bill Gates opens up about his childhood experiences and the stories behind building Microsoft in his new memoir "Source Code". I particularly appreciated his post-Microsoft reflections on how emotional acuity and maturity didn't come naturally to him early on in his career, and specifically that he _had to work on it_ over the coming decades. Like Holiday writes about, wisdom takes work, and Bill Gates seems to agree.
 
 ## What (not) to do with power
 

@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/03_2026/light-in-the-dark-stillness-in-th
 </div>
 
 ## Books Read in February 2026
+
 1. The New Empire of AI
 2. Strong Ground
 3. The Power of Now

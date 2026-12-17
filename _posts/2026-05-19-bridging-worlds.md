@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/05_2026/bridging-worlds.png
 </div>
 
 ## Books Read in April 2026
+
 1. War and Peace
 2. Debt
 3. Unreasonable Hospitality

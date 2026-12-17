@@ -14,10 +14,11 @@ thumbnail: assets/img/blog_post_images/08_2026/excavating-ground-state-human-exp
 </div>
 
 ## Books Read in July 2026
+
 1. The Remains of the Day
 2. Extremely Online
 3. Us
-4. How Emotions are Made 
+4. How Emotions are Made
 
 ## Examining the life of a butler
 

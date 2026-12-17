@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/02_2025/the-principles-of-tomorrow.jpeg
 What do artificial intelligence, hedge funds, and personality frameworks have in common? They are all featured in this month's reading list! Let's dive in.
 
 ## Books Read in January 2025
+
 1. The Coming Wave
 2. Principles
 3. The Sacred Enneagram

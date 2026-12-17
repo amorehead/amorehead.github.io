@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/01_2025/starting-off-the-new-year.jpeg
 Starting off 2025 with a mixture of classic sci-fi and non-fiction reads, here's to the new year!
 
 ## Books Read in December 2024
+
 1. The Comfort Crisis - OK, maybe I read this one earlier and just forgot to list it ;)
 2. The Fall of Hyperion
 3. Nexus
@@ -32,7 +33,7 @@ If you have grown tired of the complacency that often comes from avoiding person
 
 ## (Time) calamity strikes
 
-In [The Fall of Hyperion](https://en.wikipedia.org/wiki/The_Fall_of_Hyperion_(novel)), Dan Simmons demonstrates a mastery of world building and narrative structuring in only the second (and final) installment of a two-part sci-fi series. This entry in the Hyperion series capitalizes on the captivating world context Simmons established in the series' first installment by carefully exploring a multi-character narrative through its natural conclusion(s). Gripping and stunning, The Fall of Hyperion represents a milestone in sci-fi writing that true (e.g., AI) fans should engage.
+In [The Fall of Hyperion](<https://en.wikipedia.org/wiki/The_Fall_of_Hyperion_(novel)>), Dan Simmons demonstrates a mastery of world building and narrative structuring in only the second (and final) installment of a two-part sci-fi series. This entry in the Hyperion series capitalizes on the captivating world context Simmons established in the series' first installment by carefully exploring a multi-character narrative through its natural conclusion(s). Gripping and stunning, The Fall of Hyperion represents a milestone in sci-fi writing that true (e.g., AI) fans should engage.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/01_2025/the-fall-of-hyperion.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -56,7 +57,7 @@ When [Nexus](https://www.ynharari.com/book/nexus/) came to my awareness, I knew 
 
 ## When is enough truly enough?
 
-Michaal Easter answers this key question with a Comfort Crisis follow-up titled [Scarcity Brain](https://www.penguinrandomhouse.com/books/705376/scarcity-brain-by-michael-easter/). Using the social psychology framework of a [scarcity mindset](https://en.wikipedia.org/wiki/Scarcity_(social_psychology)), Easter points out the subtle ways modernity has been engineered to manipulate our internal states of reward, pleasure, and risk tolerance to get us to become increasingly reliant on addictive technologies and products (to our detriment). For those looking for a way to break the cycle, reading this book is a good place to start.
+Michaal Easter answers this key question with a Comfort Crisis follow-up titled [Scarcity Brain](https://www.penguinrandomhouse.com/books/705376/scarcity-brain-by-michael-easter/). Using the social psychology framework of a [scarcity mindset](<https://en.wikipedia.org/wiki/Scarcity_(social_psychology)>), Easter points out the subtle ways modernity has been engineered to manipulate our internal states of reward, pleasure, and risk tolerance to get us to become increasingly reliant on addictive technologies and products (to our detriment). For those looking for a way to break the cycle, reading this book is a good place to start.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/01_2025/scarcity-brain.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}

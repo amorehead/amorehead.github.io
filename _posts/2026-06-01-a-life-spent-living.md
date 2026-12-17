@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/06_2026/a-life-spent-living.png
 </div>
 
 ## Books Read in May 2026
+
 1. Parable of the Sower
 2. Parable of the Talents
 3. The Untethered Soul
@@ -27,13 +28,13 @@ thumbnail: assets/img/blog_post_images/06_2026/a-life-spent-living.png
   {% include figure.liquid path="assets/img/blog_post_images/06_2026/parable-of-the-sower.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 </div>
 
-Where to begin? Octavia Butler was unbelievably prescient in writing [Parable of the Sower](https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)). In it, she imagines a world ravaged by ecological uncertainty and the human (mis)behavior this inspires. Through the journey of the protagonist, Lauren Olamina, on her way to Northern California to secure economic stability and security for herself and her newly-founded spiritual community, Butler describes how tribalism and greed have transformed entire cities of the year 2025 into near combat zones rife with theft and violence. This story provides grim yet insightful warnings of the dangers of taking our planet and social fabric for granted.
+Where to begin? Octavia Butler was unbelievably prescient in writing [Parable of the Sower](<https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)>). In it, she imagines a world ravaged by ecological uncertainty and the human (mis)behavior this inspires. Through the journey of the protagonist, Lauren Olamina, on her way to Northern California to secure economic stability and security for herself and her newly-founded spiritual community, Butler describes how tribalism and greed have transformed entire cities of the year 2025 into near combat zones rife with theft and violence. This story provides grim yet insightful warnings of the dangers of taking our planet and social fabric for granted.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/06_2026/parable-of-the-talents.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
 </div>
 
-The [Parable of the Talents](https://en.wikipedia.org/wiki/Parable_of_the_Talents_(novel)) picks up right where Parable of the Sower leaves off, completing Lauren Olamina's story arc by illustrating how she spends the rest of her days building and rebuilding her spiritual community, Earthseed. Interwoven with this narrative are short journal entries written posthumously by Lauren's daughter, in which an outside and critical perspective on Earthseed is boldly shared. This book achieves a rare feat: threading the needle between science fiction, philosophy, geopolitics, and (now) historical fiction.
+The [Parable of the Talents](<https://en.wikipedia.org/wiki/Parable_of_the_Talents_(novel)>) picks up right where Parable of the Sower leaves off, completing Lauren Olamina's story arc by illustrating how she spends the rest of her days building and rebuilding her spiritual community, Earthseed. Interwoven with this narrative are short journal entries written posthumously by Lauren's daughter, in which an outside and critical perspective on Earthseed is boldly shared. This book achieves a rare feat: threading the needle between science fiction, philosophy, geopolitics, and (now) historical fiction.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/06_2026/the-untethered-soul.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}

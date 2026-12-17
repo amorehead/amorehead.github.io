@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/10_2026/reading-into-historical-figures.p
 </div>
 
 ## Books Read in September 2026
+
 1. 1491
 2. The Nvidia Way
 3. The Autobiography of Benjamin Franklin

@@ -15,7 +15,7 @@ nav_order: 2
 
 <div class="publications">
 
-* denotes equal contribution
+&#42; denotes equal contribution
 
 {% bibliography %}
 

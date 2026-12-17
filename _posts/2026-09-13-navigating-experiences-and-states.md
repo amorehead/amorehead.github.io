@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/09_2026/navigating-experiences-and-states
 </div>
 
 ## Books Read in August 2026
+
 1. Swann's Way (In Search of Lost Time, #1)
 2. Sisters in Science
 3. The Infinity Machine

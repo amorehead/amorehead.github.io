@@ -14,6 +14,7 @@ thumbnail: assets/img/blog_post_images/11_2026/roughly_we_go_into_that_good_nigh
 </div>
 
 ## Books Read in October 2026
+
 1. Subliminal
 2. My Inventions: The Autobiography of Nikola Tesla
 3. The Elements of Marie Curie

@@ -11,10 +11,10 @@ buy_link:
 started: 2024-06-01
 finished: 2024-06-28
 date: 2024-06-28
-released: 
+released:
 stars: 5
-goodreads_review: 
+goodreads_review:
 status: Finished
 ---
 
-Nassim Taleb's well-known book, [*Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets*](https://en.wikipedia.org/wiki/Fooled_by_Randomness), instills in its readers a sense of humility and perspective on how randomness should inform our decision making, letting it guide our choices of investments to make (or not make), careers to development, and (perhaps even) role models to aspire to be like. This book left me with the question, "How do we separate the signal (skill) from the noise (luck) in the modern era of work"? The only answer I can think of is for us to become more precise with how we define and measure productivity and valuable outputs, an idea introduced in Cal Newport's recent book [*​Slow Productivity: The Lost Art of Accomplishment without Burnout​*](https://calnewport.com/my-new-book-slow-productivity/) which is on my reading list for the near future.
+Nassim Taleb's well-known book, [_Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets_](https://en.wikipedia.org/wiki/Fooled_by_Randomness), instills in its readers a sense of humility and perspective on how randomness should inform our decision making, letting it guide our choices of investments to make (or not make), careers to development, and (perhaps even) role models to aspire to be like. This book left me with the question, "How do we separate the signal (skill) from the noise (luck) in the modern era of work"? The only answer I can think of is for us to become more precise with how we define and measure productivity and valuable outputs, an idea introduced in Cal Newport's recent book [_​Slow Productivity: The Lost Art of Accomplishment without Burnout​_](https://calnewport.com/my-new-book-slow-productivity/) which is on my reading list for the near future.

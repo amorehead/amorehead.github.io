@@ -16,6 +16,7 @@ thumbnail: assets/img/blog_post_images/09_2025/stories-of-time-experience-and-co
 With the August breeze at our backs, let's dive into this month's reading list.
 
 ## Books Read in August 2025
+
 1. Born a Crime
 2. Making Time
 3. Feminism is for Everybody
@@ -39,7 +40,7 @@ Modernity seems to be making it increasingly difficult to sit still and not cons
 
 ## Experiential hooks
 
-The history of feminism and women's rights in the Western world is complex and multi-faceted, and one aspect that often gets overlooked, bell hooks argues in [Feminism is for Everybody](https://www.amazon.com/Feminism-Everybody-Passionate-bell-hooks/dp/0896086283), is that the growth of the women's empowerment movement can be seen as a net positive for *everybody*. Simply put, we *all* benefit when we are *all* empowered to take ownership of our lives and decisions. For example, restricting men to speak only a limited vocabulary of simplistic emotional experiences (as is common in the West) dampens the quality of life of men as well as women, and women's empowerment plays a key role in alleviating this burden. As [systems research](https://link.springer.com/article/10.1007/s11213-009-9164-6) has shown over the last 50 years, feminism and systems theory have more in common than one might initially believe, so if we want to create (there's that word again) better systems of the future, we had better learn as best as we can from the past.
+The history of feminism and women's rights in the Western world is complex and multi-faceted, and one aspect that often gets overlooked, bell hooks argues in [Feminism is for Everybody](https://www.amazon.com/Feminism-Everybody-Passionate-bell-hooks/dp/0896086283), is that the growth of the women's empowerment movement can be seen as a net positive for _everybody_. Simply put, we _all_ benefit when we are _all_ empowered to take ownership of our lives and decisions. For example, restricting men to speak only a limited vocabulary of simplistic emotional experiences (as is common in the West) dampens the quality of life of men as well as women, and women's empowerment plays a key role in alleviating this burden. As [systems research](https://link.springer.com/article/10.1007/s11213-009-9164-6) has shown over the last 50 years, feminism and systems theory have more in common than one might initially believe, so if we want to create (there's that word again) better systems of the future, we had better learn as best as we can from the past.
 
 <div class="l-body">
   {% include figure.liquid path="assets/img/blog_post_images/09_2025/feminism-is-for-everybody.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
