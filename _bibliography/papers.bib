@@ -541,20 +541,6 @@
   abbr =         {ISC},
 }
 
-@article{cretu2026zatom2,
-  title={Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains},
-  author={Miruna Cretu* and Alex Abrudan and Antonia Panescu and Tynan Perez and Rishabh Anand and N. Benjamin Erichson and Michael W. Mahoney and Samuel Blau and Joseph Jacobson and Rafael G{\'o}mez-Bombarelli and Rex Ying and Tuomas Knowles and Pietro Li{\`o} and Alex Morehead*},
-  journal={arXiv},
-  year={2026},
-  note={Unifying molecular, material, and protein science with generative atomistic representation learning},
-  selected=true,
-  google_scholar_id={3s1wT3WcHBgC},
-  html={https://arxiv.org/abs/2610.11454},
-  abstract={Unified atomistic modeling has the potential to accelerate discovery in chemistry, materials science, and biology by bridging data-rich chemical domains and data-scarce biological contexts. However, existing generative approaches to atomistic modeling remain highly specialized to scientific disciplines (chemistry vs. biology) or do not leverage both high-volume organic (molecule) and inorganic (material) data for general-purpose pretraining. To this end, we introduce Zatom-2, an atomistic generative model pretrained on approximately five million structures from the OMol25 and OMat24 electronic structure datasets. Zatom-2 features a multiscale Transformer architecture coupled with conditional flow matching that supports force conditioning and foundational pretraining tasks such as generation, structure prediction, and prediction of molecular and material energies and forces. Empirically, Zatom-2 achieves better molecular distribution fidelity than Zatom-1 and achieves strong performance on existing molecule and material generation benchmarks. Zatom-2 demonstrates the ability to control sample generation across low- and high-force regimes, and enhances protein generation in a low-data setting through joint generative-predictive pretraining and transfer learning, increasing protein backbone designability in a length extrapolation setting from 67.8% without pretraining to 74.8% after finetuning on 2,000 protein domains. Project page: https://zatom-ai.github.io/nucleus.},
-  preview={Zatom_2.png},
-  abbr={arXiv},
-}
-
 @inproceedings{ta2026choosing,
   title={{Choosing the Right Representations: Task-Aware Fusion for Multimodal Materials Language Models}},
   author={Ta, Huu Binh and Morehead, Alex and Erichson, N. Benjamin and Fioretto, Nando and Madireddy, Sandeep},
@@ -567,4 +553,19 @@
   abstract={Multimodal language models for materials science rely on effective mechanisms for incorporating three-dimensional structural representations. MatterChat addresses this challenge using a large bridge module between a pretrained structural encoder and the LLM, together with a separate contrastive alignment stage. We instead ask whether this bridge can adaptively select and combine representations from multiple structural encoders according to the target property. We find that supervised and generative material encoders provide complementary information for property prediction. We found that, for Zatom-1, this information is not concentrated in the final layer. Instead, the most informative representations occur at different depths depending on the target property. This motivates Task-Conditioned Attention Fusion (TCAF), a lightweight attention-based bridge that uses task-conditioned latent queries to combine CHGNet features with intermediate Zatom-1 representations. The bridge is trained directly on downstream prediction tasks, allowing representation selection and material-language alignment to be learned jointly without separate contrastive pretraining. Across classification and regression tasks, TCAF outperforms MatterChat, with up to 47.8% lower RMSE, while using substantially fewer trainable parameters and halving the overall training time. Further experiments incorporating UMA-S demonstrate TCAF's flexibility across encoder combinations, with the three-encoder configuration achieving the highest macro-average classification accuracy of 89.61%.},
   preview={TCAF.png},
   abbr={AI4Mat}
+}
+
+% 2027 papers:
+@inproceedings{cretu2027zatom2,
+  title={Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains},
+  author={Miruna Cretu* and Alex Abrudan and Antonia Panescu and Tynan Perez and Rishabh Anand and N. Benjamin Erichson and Michael W. Mahoney and Samuel Blau and Joseph Jacobson and Rafael G{\'o}mez-Bombarelli and Rex Ying and Tuomas Knowles and Pietro Li{\`o} and Alex Morehead*},
+  booktitle={The Fifteenth International Conference on Learning Representations (ICLR)},
+  year={2027},
+  note={Unifying molecular, material, and protein science with generative atomistic representation learning},
+  selected=true,
+  google_scholar_id={3s1wT3WcHBgC},
+  html={https://openreview.net/forum?id=1YLDlrCVvr},
+  abstract={Unified atomistic modeling has the potential to accelerate discovery in chemistry, materials science, and biology by bridging data-rich chemical domains and data-scarce biological contexts. However, existing generative approaches to atomistic modeling remain highly specialized to scientific disciplines (chemistry vs. biology) or do not leverage both high-volume organic (molecule) and inorganic (material) data for general-purpose pretraining. To this end, we introduce Zatom-2, an atomistic generative model pretrained on approximately five million structures from the OMol25 and OMat24 electronic structure datasets. Zatom-2 features a multiscale Transformer architecture coupled with conditional flow matching that supports force conditioning and foundational pretraining tasks such as generation, structure prediction, and prediction of molecular and material energies and forces. Empirically, Zatom-2 achieves better molecular distribution fidelity than Zatom-1 and achieves strong performance on existing molecule and material generation benchmarks. Zatom-2 demonstrates the ability to control sample generation across low- and high-force regimes, and enhances protein generation in a low-data setting through joint generative-predictive pretraining and transfer learning, increasing protein backbone designability in a length extrapolation setting from 67.8% without pretraining to 74.8% after finetuning on 2,000 protein domains. Project page: https://zatom-ai.github.io/nucleus.},
+  preview={Zatom_2.png},
+  abbr={ICLR},
 }
